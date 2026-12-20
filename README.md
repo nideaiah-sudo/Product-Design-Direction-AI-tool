@@ -1,4 +1,4 @@
-# 🐱 造物猫 AI（MechCat AI）
+# <img src="./挥爪.gif" width="72" alt="猫教授挥爪" align="middle"> 造物猫 AI（MechCat AI）
 
 **AI 智能工程制图助手 · Creo Parametric 8 · 开发中**
 
